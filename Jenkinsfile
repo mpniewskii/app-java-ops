@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     tools {
-        jdk 'Java 19'
+        jdk 'Java 21'
     }
 
     environment {
